@@ -1,0 +1,52 @@
+{
+  "secim_kurali": "Tum gelistirme kumesinde 3 katli ic CV; her aramanin en yuksek ortalama AP'li adayi; ikisinden AP'si yuksek olan.",
+  "kazananlar": [
+    {
+      "arama": "manuel",
+      "aday": "M1",
+      "AP_ort": 0.434788235842334,
+      "AP_sd": 0.04413156908441653
+    },
+    {
+      "arama": "rastgele",
+      "aday": "R3",
+      "AP_ort": 0.43332749815604304,
+      "AP_sd": 0.05018323258662217
+    }
+  ],
+  "nihai_arama": "manuel",
+  "nihai_aday": "M1",
+  "konfigurasyon": {
+    "ad": "M1",
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "activation": "relu",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "scaler": "standard",
+    "dropout": 0.0,
+    "clip": false,
+    "scheduler": true
+  },
+  "egitim_ayarlari": {
+    "max_epoch": 150,
+    "patience": 15,
+    "izleme_orani": 0.15,
+    "sgd_momentum": 0.9,
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "min_lr": 1e-05
+  },
+  "karar_esigi": 0.5,
+  "ana_seed": 12954,
+  "nihai_seedler": [
+    12954,
+    12981,
+    13008
+  ],
+  "izleme_seed": 13197,
+  "bootstrap_seed": 13224
+}
