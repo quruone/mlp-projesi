@@ -1,0 +1,14 @@
+{
+  "temel_seed__train_test_bolme__python": 12927,
+  "pytorch_ana_seed": 12954,
+  "nihai_seed_2": 12981,
+  "nihai_seed_3": 13008,
+  "numpy": 13035,
+  "dis_cv": 13062,
+  "ic_cv": 13089,
+  "random_search_sgd": 13116,
+  "random_search_adam": 13143,
+  "random_search_adamw": 13170,
+  "izleme_bolmesi": 13197,
+  "bootstrap": 13224
+}

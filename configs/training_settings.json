@@ -1,0 +1,9 @@
+{
+  "max_epoch": 150,
+  "patience": 15,
+  "izleme_orani": 0.15,
+  "sgd_momentum": 0.9,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 5,
+  "min_lr": 1e-05
+}
