@@ -1,0 +1,58 @@
+{
+  "nihai_aday": "M1",
+  "konfigurasyon": {
+    "ad": "M1",
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "activation": "relu",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "scaler": "standard",
+    "dropout": 0.0,
+    "clip": false,
+    "scheduler": true
+  },
+  "egitim_ayarlari": {
+    "max_epoch": 150,
+    "patience": 15,
+    "izleme_orani": 0.15,
+    "sgd_momentum": 0.9,
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "min_lr": 1e-05
+  },
+  "ana_seed": 12954,
+  "seedler": [
+    12954,
+    12981,
+    13008
+  ],
+  "karar_esigi": 0.5,
+  "egitimler": {
+    "12954": {
+      "en_iyi_epoch": 4,
+      "durdugu_epoch": 19,
+      "sure_sn": 1.02,
+      "uyari": "",
+      "parametre_sayisi": 2017
+    },
+    "12981": {
+      "en_iyi_epoch": 5,
+      "durdugu_epoch": 20,
+      "sure_sn": 1.08,
+      "uyari": "",
+      "parametre_sayisi": 2017
+    },
+    "13008": {
+      "en_iyi_epoch": 5,
+      "durdugu_epoch": 20,
+      "sure_sn": 1.1,
+      "uyari": "",
+      "parametre_sayisi": 2017
+    }
+  },
+  "kilitli_dosya_sha256": "a0807047f6f251d2705a42034faa35a55a1346322aadee5dfc2ca3a8e2a5d5cd"
+}
